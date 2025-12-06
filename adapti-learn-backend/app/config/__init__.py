@@ -2,7 +2,7 @@ from pydantic_settings import BaseSettings
 from functools import lru_cache
 from motor.motor_asyncio import AsyncIOMotorClient, AsyncIOMotorDatabase
 from typing import AsyncGenerator
-
+from pydantic import Field
 
 class Settings(BaseSettings):
     MONGODB_URI: str = "mongodb://localhost:27017"
@@ -16,6 +16,9 @@ class Settings(BaseSettings):
     VAPI_OPENAI_MODEL: str = "gpt-4o Cluster"
     VAPI_11LABS_VOICE_PROVIDER: str = "11labs"
     VAPI_11LABS_VOICE_ID: str = "burt"
+    GEMINI_API_KEY: str = Field("AIzaSyCV0e32wD13rEuln96mwMTfK344fYvKOEM", description="Google Gemini API key")
+    
+
 
     class Config:
         env_file = ".env"

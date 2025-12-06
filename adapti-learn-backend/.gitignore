@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+
+# FastAPI / Uvicorn files
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# MyPy / Pyre
+.mypy_cache/
+.pyre/
+
+# Pip dependency
+pip-wheel-metadata/
+
+# Pytest
+.pytest_cache/
+.coverage
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Cache
+.cache/
+
+# OneDrive temporary files
+~$*
